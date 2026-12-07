@@ -385,7 +385,7 @@ def run(context):
         buttons = (
             (TOGGLE_CMD_ID, get_toggle_label(is_on), "Toggle auto-export on save", ToggleCreatedHandler(), toggle_icon_dir, True),
             (NOW_CMD_ID, "GitHub Export Now", "Export open files immediately", NowCreatedHandler(), RES_BLUE, True),
-            (FOLDER_CMD_ID, "GitHub Export Folder...", "Change target GitHub repository folder", FolderCreatedHandler(), RES_BLUE, False),
+            (FOLDER_CMD_ID, "GitHub Export Folder...", "Change target GitHub repository folder", FolderCreatedHandler(), RES_BLUE, True),
         )
 
         qat = ui.toolbars.itemById("QAT")
