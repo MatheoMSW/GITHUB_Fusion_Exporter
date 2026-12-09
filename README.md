@@ -12,10 +12,11 @@ Choose between two versions depending on your workflow:
 
 * **Auto-Export on Save (Add-In):** Silently updates your repository folder whenever you press `Ctrl + S` (`Cmd + S` on Mac).
 * **Top-Bar Controls (Add-In):**
-  * **Green / Red Square (Next to Save):** Toggle automatic export on save **ON** or **OFF**.
+  * **Orange Square (Next to Save):** Trigger an selection for the export Folder (**GitHub Export Folder**).
   * **Blue Square (Next to Save):** Trigger an immediate manual export (**GitHub Export Now**).
-  * **GitHub Export Folder... (`Utilities > Add-Ins`):** Switch your target local repository folder anytime.
+  * **Green / Red Square (Next to Save):** Toggle automatic export on save **ON** or **OFF**.
 * **Multi-Format 3D & Electronics Support:**
+  * **makes two folders in one main folder, one for the Case and one for the PCB** 
   * **3D CAD & 3D PCB:** `.step`, `.stl` (for interactive 3D browser previews on GitHub), `.3mf`, and native `.f3d`.
   * **2D Electronics:** `.brd` / `.fbrd` (2D PCB layout) and `.sch` / `.fsch` (schematic).
 * **Automatic `VERSION.txt` Manifest:** Records the Fusion 360 version number (e.g., `v14`), export timestamp, and a description of every exported file.
