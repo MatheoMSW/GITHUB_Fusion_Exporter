@@ -16,7 +16,7 @@ Choose between two versions depending on your workflow:
   * **Blue Square (Next to Save):** Trigger an immediate manual export (**GitHub Export Now**).
   * **Green / Red Square (Next to Save):** Toggle automatic export on save **ON** or **OFF**.
 * **Multi-Format 3D & Electronics Support:**
-  * **makes two folders in one main folder, one for the Case and one for the PCB** 
+  * **Makes two folders in one Main folder, one for the Case and one for the PCB** 
   * **3D CAD & 3D PCB:** `.step`, `.stl` (for interactive 3D browser previews on GitHub), `.3mf`, and native `.f3d`.
   * **2D Electronics:** `.brd` / `.fbrd` (2D PCB layout) and `.sch` / `.fsch` (schematic).
 * **Automatic `VERSION.txt` Manifest:** Records the Fusion 360 version number (e.g., `v14`), export timestamp, and a description of every exported file.
